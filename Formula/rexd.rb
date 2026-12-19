@@ -5,23 +5,23 @@ class Rexd < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/tornikegomareli/rexd/releases/download/v0.4.0/rexd_darwin_arm64.tar.gz"
-      sha256 "e70fd2eebb64afe954c983d7e7469369d23bf35b565804f2335d94c1a7c3ec07"
+      url "https://github.com/tornikegomareli/rexd/releases/download/v0.5.0/rexd_darwin_arm64.tar.gz"
+      sha256 "261cf4993ef5047ea4c8bdf3f2154f7a7782a0520a30c3935a3a850dd883e87a"
     end
     on_intel do
-      url "https://github.com/tornikegomareli/rexd/releases/download/v0.4.0/rexd_darwin_amd64.tar.gz"
-      sha256 "a1e9683e2bfb464de37ec498254cd0ee6f1c29442bc753572ac9de9c887a4a0a"
+      url "https://github.com/tornikegomareli/rexd/releases/download/v0.5.0/rexd_darwin_amd64.tar.gz"
+      sha256 "1f978397a5d24520926737a1d389981b7b844af93b3c49239f011f462c9515b1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tornikegomareli/rexd/releases/download/v0.4.0/rexd_linux_arm64.tar.gz"
-      sha256 "1ffdbe9a8ac6973d06fc788fb9eb463d40b443981f66eb3c6b7f7f20c8739bef"
+      url "https://github.com/tornikegomareli/rexd/releases/download/v0.5.0/rexd_linux_arm64.tar.gz"
+      sha256 "6bf9e9e84a06134ac6131434d6064b09ed1fecfe6d74d3486e43d3ace3c18c16"
     end
     on_intel do
-      url "https://github.com/tornikegomareli/rexd/releases/download/v0.4.0/rexd_linux_amd64.tar.gz"
-      sha256 "080e28bc7c05cc358bcf2c43e7e0d29e440b13646e22e599488f9a24c0ca442d"
+      url "https://github.com/tornikegomareli/rexd/releases/download/v0.5.0/rexd_linux_amd64.tar.gz"
+      sha256 "81dabc8947bd47c133c57b283df7641004a73f2fc1dd44fb2a029854a12ed3a0"
     end
   end
 
